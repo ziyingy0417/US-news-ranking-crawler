@@ -1,0 +1,188 @@
+﻿subject,rank,school_name,location,peer_assessment_score,tie_flag
+"physics","#1","California Institute of Technology","Pasadena, CA","4.9",TRUE
+"physics","#1","Massachusetts Institute of Technology","Cambridge, MA","4.9",TRUE
+"physics","#1","Princeton University","Princeton, NJ","4.9",TRUE
+"physics","#1","Stanford University","Stanford, CA","4.9",TRUE
+"physics","#5","Harvard University","Cambridge, MA","4.8",TRUE
+"physics","#5","University of California--Berkeley","Berkeley, CA","4.8",TRUE
+"physics","#7","University of Chicago","Chicago, IL","4.6",FALSE
+"physics","#8","Columbia University","New York, NY","4.5",TRUE
+"physics","#8","Cornell University","Ithaca, NY","4.5",TRUE
+"physics","#8","University of California--Santa Barbara","Santa Barbara, CA","4.5",TRUE
+"physics","#8","University of Illinois--Urbana-Champaign","Urbana, IL","4.5",TRUE
+"physics","#12","Yale University","New Haven, CT","4.4",FALSE
+"physics","#13","University of Colorado--Boulder","Boulder, CO","4.3",FALSE
+"physics","#14","Johns Hopkins University","Baltimore, MD","4.2",TRUE
+"physics","#14","University of Maryland--College Park","College Park, MD","4.2",TRUE
+"physics","#14","University of Michigan--Ann Arbor","Ann Arbor, MI","4.2",TRUE
+"physics","#14","University of Pennsylvania","Philadelphia, PA","4.2",TRUE
+"physics","#14","University of Texas--Austin","Austin, TX","4.2",TRUE
+"physics","#19","University of California--Los Angeles","Los Angeles, CA","4.1",FALSE
+"physics","#20","University of California--San Diego","La Jolla, CA","4.0",TRUE
+"physics","#20","University of Washington","Seattle, WA","4.0",TRUE
+"physics","#22","Brown University","Providence, RI","3.9",TRUE
+"physics","#22","Duke University","Durham, NC","3.9",TRUE
+"physics","#22","Georgia Institute of Technology","Atlanta, GA","3.9",TRUE
+"physics","#22","Northwestern University","Evanston, IL","3.9",TRUE
+"physics","#22","Ohio State University","Columbus, OH","3.9",TRUE
+"physics","#22","University of Wisconsin--Madison","Madison, WI","3.9",TRUE
+"physics","#28","Pennsylvania State University--University Park","University Park, PA","3.8",TRUE
+"physics","#28","Rice University","Houston, TX","3.8",TRUE
+"physics","#28","Stony Brook University--SUNY","Stony Brook, NY","3.8",TRUE
+"physics","#28","University of Minnesota--Twin Cities","Minneapolis, MN","3.8",TRUE
+"physics","#32","Carnegie Mellon University","Pittsburgh, PA","3.7",TRUE
+"physics","#32","New York University","New York, NY","3.7",TRUE
+"physics","#34","Michigan State University","East Lansing, MI","3.6",TRUE
+"physics","#34","Purdue University--West Lafayette","West Lafayette, IN","3.6",TRUE
+"physics","#34","Rutgers University--New Brunswick","Piscataway, NJ","3.6",TRUE
+"physics","#34","University of Arizona","Tucson, AZ","3.6",TRUE
+"physics","#34","University of California--Davis","Davis, CA","3.6",TRUE
+"physics","#34","University of California--Irvine","Irvine, CA","3.6",TRUE
+"physics","#34","University of North Carolina--Chapel Hill","Chapel Hill, NC","3.6",TRUE
+"physics","#34","Vanderbilt University","Nashville, TN","3.6",TRUE
+"physics","#34","Washington University in St. Louis","St. Louis, MO","3.6",TRUE
+"physics","#43","Arizona State University","Tempe, AZ","3.5",TRUE
+"physics","#43","Texas A&M University--College Station","College Station, TX","3.5",TRUE
+"physics","#43","University of Florida","Gainesville, FL","3.5",TRUE
+"physics","#43","University of Rochester","Rochester, NY","3.5",TRUE
+"physics","#43","University of Virginia","Charlottesville, VA","3.5",TRUE
+"physics","#48","Indiana University--Bloomington","Bloomington, IN","3.4",TRUE
+"physics","#48","Northeastern University","Boston, MA","3.4",TRUE
+"physics","#48","University of California--Santa Cruz","Santa Cruz, CA","3.4",TRUE
+"physics","#48","Virginia Tech","Blacksburg, VA","3.4",TRUE
+"physics","#52","Boston University","Boston, MA","3.3",TRUE
+"physics","#52","Dartmouth College","Hanover, NH","3.3",TRUE
+"physics","#52","Florida State University","Tallahassee, FL","3.3",TRUE
+"physics","#52","University of Massachusetts--Amherst","Worcester, MA","3.3",TRUE
+"physics","#52","University of Notre Dame","Notre Dame, IN","3.3",TRUE
+"physics","#52","University of Pittsburgh","Pittsburgh, PA","3.3",TRUE
+"physics","#52","University of Southern California","Los Angeles, CA","3.3",TRUE
+"physics","#59","Louisiana State University--Baton Rouge","Baton Rouge, LA","3.2",TRUE
+"physics","#59","Rensselaer Polytechnic Institute","Troy, NY","3.2",TRUE
+"physics","#59","University of Tennessee--Knoxville","Knoxville, TN","3.2",TRUE
+"physics","#62","Brandeis University","Waltham, MA","3.1",TRUE
+"physics","#62","Case Western Reserve University","Cleveland, OH","3.1",TRUE
+"physics","#62","CUNY Graduate School and University Center","New York, NY","3.1",TRUE
+"physics","#62","Iowa State University","Ames, IA","3.1",TRUE
+"physics","#62","North Carolina State University","Raleigh, NC","3.1",TRUE
+"physics","#62","Syracuse University","Syracuse, NY","3.1",TRUE
+"physics","#62","University of California--Riverside","Riverside, CA","3.1",TRUE
+"physics","#62","University of Delaware","Newark, DE","3.1",TRUE
+"physics","#62","University of Iowa","Iowa City, IA","3.1",TRUE
+"physics","#62","University of Nebraska--Lincoln","Lincoln, NE","3.1",TRUE
+"physics","#62","University of Oregon","Eugene, OR","3.1",TRUE
+"physics","#73","Boston College","Chestnut Hill, MA","3.0",TRUE
+"physics","#73","Colorado School of Mines","Golden, CO","3.0",TRUE
+"physics","#73","Emory University","Atlanta, GA","3.0",TRUE
+"physics","#73","Tufts University","Medford, MA","3.0",TRUE
+"physics","#73","University of Connecticut","Storrs, CT","3.0",TRUE
+"physics","#73","University of Illinois--Chicago","Chicago, IL","3.0",TRUE
+"physics","#73","University of New Mexico","Albuquerque, NM","3.0",TRUE
+"physics","#73","William & Mary","Williamsburg, VA","3.0",TRUE
+"physics","#81","Georgetown University","Washington, DC","2.9",TRUE
+"physics","#81","University of Central Florida","Orlando, FL","2.9",TRUE
+"physics","#81","University of Georgia","Athens, GA","2.9",TRUE
+"physics","#81","University of Houston","Houston, TX","2.9",TRUE
+"physics","#81","University of Utah","Salt Lake City, UT","2.9",TRUE
+"physics","#86","Clemson University","Clemson, SC","2.8",TRUE
+"physics","#86","Colorado State University","Fort Collins, CO","2.8",TRUE
+"physics","#86","Kansas State University","Manhattan, KS","2.8",TRUE
+"physics","#86","Oregon State University","Corvallis, OR","2.8",TRUE
+"physics","#86","Rochester Institute of Technology","Rochester, NY","2.8",TRUE
+"physics","#86","Tulane University","New Orleans, LA","2.8",TRUE
+"physics","#86","University at Buffalo--SUNY","Buffalo, NY","2.8",TRUE
+"physics","#86","University of Kansas","Lawrence, KS","2.8",TRUE
+"physics","#86","University of Missouri","Columbia, MO","2.8",TRUE
+"physics","#86","University of New Hampshire","Durham, NH","2.8",TRUE
+"physics","#86","West Virginia University","Morgantown, WV","2.8",TRUE
+"physics","#97","Auburn University","Auburn, AL","2.7",TRUE
+"physics","#97","Brigham Young University","Provo, UT","2.7",TRUE
+"physics","#97","Drexel University","Philadelphia, PA","2.7",TRUE
+"physics","#97","George Washington University","Washington, DC","2.7",TRUE
+"physics","#97","Temple University","Philadelphia, PA","2.7",TRUE
+"physics","#97","University of Hawaii--Manoa","Honolulu, HI","2.7",TRUE
+"physics","#97","University of Wisconsin--Milwaukee","Milwaukee, WI","2.7",TRUE
+"physics","#104","Baylor University","Waco, TX","2.6",TRUE
+"physics","#104","Illinois Institute of Technology","Chicago, IL","2.6",TRUE
+"physics","#104","Naval Postgraduate School","Monterey, CA","2.6",TRUE
+"physics","#104","Ohio University","Athens, OH","2.6",TRUE
+"physics","#104","The University of Oklahoma","Norman, OK","2.6",TRUE
+"physics","#104","University of California--Merced","Merced, CA","2.6",TRUE
+"physics","#104","University of Cincinnati","Cincinnati, OH","2.6",TRUE
+"physics","#104","University of Kentucky","Lexington, KY","2.6",TRUE
+"physics","#104","Washington State University","Pullman, WA","2.6",TRUE
+"physics","#113","George Mason University","Fairfax, VA","2.5",TRUE
+"physics","#113","Michigan Technological University","Houghton, MI","2.5",TRUE
+"physics","#113","New Mexico State University","Las Cruces, NM","2.5",TRUE
+"physics","#113","Oklahoma State University","Stillwater, OK","2.5",TRUE
+"physics","#113","Stevens Institute of Technology","Hoboken, NJ","2.5",TRUE
+"physics","#113","Texas Tech University","Lubbock, TX","2.5",TRUE
+"physics","#113","University at Albany--SUNY","Albany, NY","2.5",TRUE
+"physics","#113","University of Alabama","Tuscaloosa, AL","2.5",TRUE
+"physics","#113","University of Alabama--Huntsville","Huntsville, AL","2.5",TRUE
+"physics","#113","University of Arkansas--Fayetteville","Fayetteville, AR","2.5",TRUE
+"physics","#113","University of Maryland--Baltimore County","Baltimore, MD","2.5",TRUE
+"physics","#113","University of Massachusetts--Lowell","Lowell, MA","2.5",TRUE
+"physics","#113","University of Miami","Coral Gables, FL","2.5",TRUE
+"physics","#113","University of Texas--Arlington","Arlington, TX","2.5",TRUE
+"physics","#113","University of Texas--Dallas","Richardson, TX","2.5",TRUE
+"physics","#113","Wake Forest University","Winston-Salem, NC","2.5",TRUE
+"physics","#113","Wayne State University","Detroit, MI","2.5",TRUE
+"physics","#130","Georgia State University","Atlanta, GA","2.4",TRUE
+"physics","#130","Howard University","Washington, DC","2.4",TRUE
+"physics","#130","Indiana University Indianapolis","","2.4",TRUE
+"physics","#130","Lehigh University","Bethlehem, PA","2.4",TRUE
+"physics","#130","SMU","Dallas, TX","2.4",TRUE
+"physics","#130","University of Denver","","2.4",TRUE
+"physics","#130","University of Rhode Island","Kingston, RI","2.4",TRUE
+"physics","#130","University of South Carolina","Columbia, SC","2.4",TRUE
+"physics","#130","Wesleyan University","Middletown, CT","2.4",TRUE
+"physics","#139","Binghamton University--SUNY","Binghampton, NY","2.3",TRUE
+"physics","#139","Florida International University","Miami, FL","2.3",TRUE
+"physics","#139","Montana State University","Bozeman, MT","2.3",TRUE
+"physics","#139","New Jersey Institute of Technology","Newark, NJ","2.3",TRUE
+"physics","#139","University of Alabama at Birmingham","Birmingham, AL","2.3",TRUE
+"physics","#139","University of Maine","Orono, ME","2.3",TRUE
+"physics","#139","University of North Carolina--Charlotte","Charlotte, NC","2.3",TRUE
+"physics","#139","University of Wyoming","","2.3",TRUE
+"physics","#139","Utah State University","Logan, UT","2.3",TRUE
+"physics","#148","Florida Institute of Technology","Melbourne, FL","2.2",TRUE
+"physics","#148","Kent State University","Kent, OH","2.2",TRUE
+"physics","#148","Missouri University of Science & Technology","Rolla, MO","2.2",TRUE
+"physics","#148","South Dakota School of Mines and Technology","Rapid City, SD","2.2",TRUE
+"physics","#148","University of Idaho","Moscow, ID","2.2",TRUE
+"physics","#148","University of Louisville","Louisville, KY","2.2",TRUE
+"physics","#148","University of Mississippi","University, MS","2.2",TRUE
+"physics","#148","University of Nevada--Las Vegas","Las Vegas, NV","2.2",TRUE
+"physics","#148","University of South Florida","Tampa, FL","2.2",TRUE
+"physics","#148","University of Texas--San Antonio","San Antonio, TX","2.2",TRUE
+"physics","#148","University of Toledo","Toledo, OH","2.2",TRUE
+"physics","#159","Air Force Institute of Technology","Wright-Patterson AFB, OH","2.1",TRUE
+"physics","#159","Mississippi State University","Mississippi State, MS","2.1",TRUE
+"physics","#159","North Dakota State University","Fargo, ND","2.1",TRUE
+"physics","#159","Old Dominion University","Norfolk, VA","2.1",TRUE
+"physics","#159","University of Colorado--Colorado Springs","Colorado Springs, CO","2.1",TRUE
+"physics","#159","Worcester Polytechnic Institute","Worcester, MA","2.1",TRUE
+"physics","#165","Central Michigan University","Mount Pleasant, MI","2.0",TRUE
+"physics","#165","Clarkson University","Potsdam, NY","2.0",TRUE
+"physics","#165","Florida Atlantic University","Boca Raton, FL","2.0",TRUE
+"physics","#165","Northern Illinois University","DeKalb, IL","2.0",TRUE
+"physics","#165","The Catholic University of America","Washington, DC","2.0",TRUE
+"physics","#165","University of Akron","Akron, OH","2.0",TRUE
+"physics","#165","University of Alaska--Fairbanks","Fairbanks, AK","2.0",TRUE
+"physics","#165","University of Nevada--Reno","Reno, NV","2.0",TRUE
+"physics","#165","University of North Texas","Denton, TX","2.0",TRUE
+"physics","#174","Southern Illinois University--Carbondale","Carbondale, IL","1.9",TRUE
+"physics","#174","University of Arkansas--Little Rock","Little Rock, AR","1.9",TRUE
+"physics","#174","University of Dayton","Dayton, OH","1.9",TRUE
+"physics","#174","University of Massachusetts-Boston","Boston, MA","1.9",TRUE
+"physics","#174","University of Missouri--Kansas City","Kansas City, MO","1.9",TRUE
+"physics","#174","University of Missouri--St. Louis","","1.9",TRUE
+"physics","#174","University of North Dakota","","1.9",TRUE
+"physics","#174","University of South Dakota","Vermillion, SD","1.9",TRUE
+"physics","#174","Western Michigan University","Kalamazoo, MI","1.9",TRUE
+"physics","#183","University of Memphis","Memphis, TN","1.8",TRUE
+"physics","#183","University of Tulsa","Tulsa, OK","1.8",TRUE
+"physics","#185","Hampton University","Hampton, VA","1.7",TRUE
+"physics","#185","Portland State University","Portland, OR","1.7",TRUE
+"physics","#187","University of Southern Mississippi","Hattiesburg, MS","1.5",FALSE
