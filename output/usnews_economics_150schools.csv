@@ -1,0 +1,151 @@
+﻿subject,rank,school_name,location,peer_assessment_score,tie_flag
+"economics","#1","Harvard University","Cambridge, MA","5.0",TRUE
+"economics","#1","Massachusetts Institute of Technology","Cambridge, MA","5.0",TRUE
+"economics","#1","Stanford University","Stanford, CA","5.0",TRUE
+"economics","#1","University of California--Berkeley","Berkeley, CA","5.0",TRUE
+"economics","#1","University of Chicago","Chicago, IL","5.0",TRUE
+"economics","#6","Princeton University","Princeton, NJ","4.9",TRUE
+"economics","#6","Yale University","New Haven, CT","4.9",TRUE
+"economics","#8","Northwestern University","Evanston, IL","4.7",FALSE
+"economics","#9","Columbia University","New York, NY","4.6",TRUE
+"economics","#9","University of Pennsylvania","Philadelphia, PA","4.6",TRUE
+"economics","#11","University of California--Los Angeles","Los Angeles, CA","4.5",FALSE
+"economics","#12","New York University","New York, NY","4.4",TRUE
+"economics","#12","University of Michigan--Ann Arbor","Ann Arbor, MI","4.4",TRUE
+"economics","#14","University of California--San Diego","La Jolla, CA","4.3",FALSE
+"economics","#15","Brown University","Providence, RI","4.2",TRUE
+"economics","#15","California Institute of Technology","Pasadena, CA","4.2",TRUE
+"economics","#15","Cornell University","Ithaca, NY","4.2",TRUE
+"economics","#15","University of Wisconsin--Madison","Madison, WI","4.2",TRUE
+"economics","#19","Duke University","Durham, NC","4.1",FALSE
+"economics","#20","University of Minnesota--Twin Cities","Minneapolis, MN","4.0",FALSE
+"economics","#21","Carnegie Mellon University","","3.8",TRUE
+"economics","#21","Johns Hopkins University","Baltimore, MD","3.8",TRUE
+"economics","#21","University of Texas--Austin","Austin, TX","3.8",TRUE
+"economics","#24","Boston University","Boston, MA","3.7",TRUE
+"economics","#24","University of California--Davis","Davis, CA","3.7",TRUE
+"economics","#24","University of Maryland--College Park","College Park, MD","3.7",TRUE
+"economics","#27","Pennsylvania State University--University Park","University Park, PA","3.6",TRUE
+"economics","#27","University of Rochester","Rochester, NY","3.6",TRUE
+"economics","#29","Boston College","Chestnut Hill, MA","3.5",TRUE
+"economics","#29","University of Virginia","Charlottesville, VA","3.5",TRUE
+"economics","#29","Washington University in St. Louis","St. Louis, MO","3.5",TRUE
+"economics","#32","Michigan State University","East Lansing, MI","3.4",TRUE
+"economics","#32","University of Illinois--Urbana-Champaign","Urbana, IL","3.4",TRUE
+"economics","#32","University of North Carolina--Chapel Hill","Chapel Hill, NC","3.4",TRUE
+"economics","#32","University of Southern California","Los Angeles, CA","3.4",TRUE
+"economics","#32","Vanderbilt University","Nashville, TN","3.4",TRUE
+"economics","#37","Arizona State University","Tempe, AZ","3.3",TRUE
+"economics","#37","Georgetown University","Washington, DC","3.3",TRUE
+"economics","#37","Ohio State University","Columbus, OH","3.3",TRUE
+"economics","#37","University of California--Santa Barbara","Santa Barbara, CA","3.3",TRUE
+"economics","#41","Indiana University--Bloomington","Bloomington, IN","3.2",TRUE
+"economics","#41","University of Arizona","Tucson, AZ","3.2",TRUE
+"economics","#41","University of California--Irvine","Irvine, CA","3.2",TRUE
+"economics","#41","University of Pittsburgh","Pittsburgh, PA","3.2",TRUE
+"economics","#41","University of Washington","Seattle, WA","3.2",TRUE
+"economics","#46","Rice University","Houston, TX","3.1",TRUE
+"economics","#46","Texas A&M University--College Station","College Station, TX","3.1",TRUE
+"economics","#46","University of Colorado--Boulder","Boulder, CO","3.1",TRUE
+"economics","#46","University of Notre Dame","Notre Dame, IN","3.1",TRUE
+"economics","#50","Purdue--West Lafayette","West Lafayette, IN","3.0",TRUE
+"economics","#50","Rutgers University--New Brunswick","New Brunswick, NJ","3.0",TRUE
+"economics","#52","Emory University","Atlanta, GA","2.9",FALSE
+"economics","#53","Stony Brook University--SUNY","Stony Brook, NY","2.8",TRUE
+"economics","#53","Syracuse University","Syracuse, NY","2.8",TRUE
+"economics","#53","University of California--Santa Cruz","Santa Cruz, CA","2.8",TRUE
+"economics","#56","University of California--Riverside","Riverside, CA","2.7",TRUE
+"economics","#56","University of Georgia","","2.7",TRUE
+"economics","#56","University of Iowa","Iowa City, IA","2.7",TRUE
+"economics","#56","University of Oregon","Eugene, OR","2.7",TRUE
+"economics","#60","SMU","Dallas, TX","2.6",FALSE
+"economics","#61","CUNY Graduate School and University Center","New York, NY","2.5",TRUE
+"economics","#61","George Washington University","Washington, DC","2.5",TRUE
+"economics","#61","Georgia Institute of Technology","Atlanta, GA","2.5",TRUE
+"economics","#61","Georgia State University","Atlanta, GA","2.5",TRUE
+"economics","#61","Iowa State University","Ames, IA","2.5",TRUE
+"economics","#61","North Carolina State University--Raleigh","Raleigh, NC","2.5",TRUE
+"economics","#61","University of Florida","Gainesville, FL","2.5",TRUE
+"economics","#68","Brandeis University","Waltham, MA","2.4",TRUE
+"economics","#68","Claremont Graduate University","Claremont, CA","2.4",TRUE
+"economics","#68","Tufts University","","2.4",TRUE
+"economics","#68","University of Houston","Houston, TX","2.4",TRUE
+"economics","#68","Virginia Tech","Blacksburg, VA","2.4",TRUE
+"economics","#73","Florida State University","Tallahassee, FL","2.3",TRUE
+"economics","#73","University of Connecticut","Storrs, CT","2.3",TRUE
+"economics","#73","University of Illinois--Chicago","Chicago, IL","2.3",TRUE
+"economics","#73","University of Massachusetts--Amherst","Amherst, MA","2.3",TRUE
+"economics","#77","Binghamton University--SUNY","Binghamton, NY","2.2",TRUE
+"economics","#77","Tulane University","New Orleans, LA","2.2",TRUE
+"economics","#77","University of Kentucky","Lexington, KY","2.2",TRUE
+"economics","#77","University of Miami","Coral Gables, FL","2.2",TRUE
+"economics","#81","American University","Washington, DC","2.1",TRUE
+"economics","#81","Clemson University","Clemson, SC","2.1",TRUE
+"economics","#81","George Mason University","Fairfax, VA","2.1",TRUE
+"economics","#81","Northeastern University","Boston, MA","2.1",TRUE
+"economics","#81","RAND School of Public Policy","Santa Monica, CA","2.1",TRUE
+"economics","#81","University at Albany--SUNY","Albany, NY","2.1",TRUE
+"economics","#81","University at Buffalo--SUNY","Buffalo, NY","2.1",TRUE
+"economics","#81","University of Alabama","","2.1",TRUE
+"economics","#81","University of Kansas","Lawrence, KS","2.1",TRUE
+"economics","#81","University of Tennessee--Knoxville","","2.1",TRUE
+"economics","#91","The University of Oklahoma","Norman, OK","2.0",TRUE
+"economics","#91","University of Missouri","Columbia, MO","2.0",TRUE
+"economics","#91","University of South Carolina","Columbia, SC","2.0",TRUE
+"economics","#91","University of Texas--Dallas","Richardson, TX","2.0",TRUE
+"economics","#91","University of Utah","Salt Lake City, UT","2.0",TRUE
+"economics","#91","Washington State University","Pullman, WA","2.0",TRUE
+"economics","#97","Fordham University","Bronx, NY","1.9",TRUE
+"economics","#97","Howard University","Washington, DC","1.9",TRUE
+"economics","#97","Louisiana State University--Baton Rouge","Baton Rouge, LA","1.9",TRUE
+"economics","#97","Oregon State University","Corvallis, OR","1.9",TRUE
+"economics","#97","Teachers College, Columbia University","New York, NY","1.9",TRUE
+"economics","#97","University of California--San Francisco","","1.9",TRUE
+"economics","#97","University of Delaware","Newark, DE","1.9",TRUE
+"economics","#97","University of Wisconsin--Milwaukee","Milwaukee, WI","1.9",TRUE
+"economics","#105","Colorado State University","Fort Collins, CO","1.8",TRUE
+"economics","#105","Kansas State University","Manhattan, KS","1.8",TRUE
+"economics","#105","New School","New York, NY","1.8",TRUE
+"economics","#105","Temple University","Philadelphia, PA","1.8",TRUE
+"economics","#105","University of Nebraska--Lincoln","Lincoln, NE","1.8",TRUE
+"economics","#105","University of New Mexico","Albuquerque, NM","1.8",TRUE
+"economics","#105","University of Wyoming","","1.8",TRUE
+"economics","#105","West Virginia University","","1.8",TRUE
+"economics","#113","Auburn University","","1.7",TRUE
+"economics","#113","Drexel University","Philadelphia, PA","1.7",TRUE
+"economics","#113","Indiana University Indianapolis","Indianapolis, IN","1.7",TRUE
+"economics","#113","Lehigh University","Bethlehem, PA","1.7",TRUE
+"economics","#113","University of Arkansas","Fayetteville, AR","1.7",TRUE
+"economics","#113","University of Hawaii--Manoa","Honolulu, HI","1.7",TRUE
+"economics","#113","University of Mississippi","University, MS","1.7",TRUE
+"economics","#113","University of North Carolina--Greensboro","Greensboro, NC","1.7",TRUE
+"economics","#113","Utah State University","Logan, UT","1.7",TRUE
+"economics","#122","Oklahoma State University","","1.6",TRUE
+"economics","#122","University of Maryland--Baltimore","","1.6",TRUE
+"economics","#122","University of New Hampshire","Durham, NH","1.6",TRUE
+"economics","#122","Wayne State University","Detroit, MI","1.6",TRUE
+"economics","#126","Clark University","Worcester, MA","1.5",TRUE
+"economics","#126","Colorado School of Mines","Golden, CO","1.5",TRUE
+"economics","#126","Florida International University","Miami, FL","1.5",TRUE
+"economics","#126","New Mexico State University","Las Cruces, NM","1.5",TRUE
+"economics","#126","Southern Illinois University--Carbondale","Carbondale, IL","1.5",TRUE
+"economics","#126","Texas Tech University","Lubbock, TX","1.5",TRUE
+"economics","#126","University of Nevada--Reno","Reno, NV","1.5",TRUE
+"economics","#126","University of Rhode Island","Kingston, RI","1.5",TRUE
+"economics","#126","University of South Florida","Tampa, FL","1.5",TRUE
+"economics","#135","Northern Illinois University","DeKalb, IL","1.4",TRUE
+"economics","#135","Oklahoma State University--Oklahoma City","","1.4",TRUE
+"economics","#135","Pennsylvania State University--Penn State Abington","","1.4",TRUE
+"economics","#135","Western Michigan University","Kalamazoo, MI","1.4",TRUE
+"economics","#139","Middle Tennessee State University","Murfreesboro, TN","1.3",TRUE
+"economics","#139","Suffolk University","Boston, MA","1.3",TRUE
+"economics","#139","Texas A&M University--Commerce","","1.3",TRUE
+"economics","#139","University of Hartford","","1.3",TRUE
+"economics","#139","University of New Orleans","","1.3",TRUE
+"economics","#139","University of Southern Mississippi","Long Beach, MS","1.3",TRUE
+"economics","#145","Queens University of Charlotte","","1.2",TRUE
+"economics","#145","University of La Verne","","1.2",TRUE
+"economics","#147","Cornerstone University","","1.1",TRUE
+"economics","#147","MCPHS University","Boston, MA","1.1",TRUE
+"economics","#147","Ohio State University--Mansfield","","1.1",TRUE
+"economics","#147","Sullivan University","Louisville, KY","1.1",TRUE

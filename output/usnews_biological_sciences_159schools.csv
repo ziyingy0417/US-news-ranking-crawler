@@ -1,0 +1,160 @@
+﻿subject,rank,school_name,location,peer_assessment_score,tie_flag
+"biological_sciences","#1","Massachusetts Institute of Technology","Cambridge, MA","4.9",TRUE
+"biological_sciences","#1","The Scripps Research Institute","La Jolla, CA","4.9",TRUE
+"biological_sciences","#3","Harvard University","Boston, MA","4.8",TRUE
+"biological_sciences","#3","Stanford University","Stanford, CA","4.8",TRUE
+"biological_sciences","#3","University of California--Berkeley","Berkeley, CA","4.8",TRUE
+"biological_sciences","#6","California Institute of Technology","Pasadena, CA","4.7",TRUE
+"biological_sciences","#6","Cold Spring Harbor Laboratory","Cold Spring Harbor, NY","4.7",TRUE
+"biological_sciences","#6","Cornell University","Ithaca, NY","4.7",TRUE
+"biological_sciences","#6","Johns Hopkins University","Baltimore, MD","4.7",TRUE
+"biological_sciences","#6","Princeton University","Princeton, NJ","4.7",TRUE
+"biological_sciences","#6","University of California--San Francisco","San Francisco, CA","4.7",TRUE
+"biological_sciences","#12","Rockefeller University","New York, NY","4.6",TRUE
+"biological_sciences","#12","University of Illinois--Urbana-Champaign","Urbana, IL","4.6",TRUE
+"biological_sciences","#12","University of Michigan--Ann Arbor","Ann Arbor, MI","4.6",TRUE
+"biological_sciences","#12","Yale University","New Haven, CT","4.6",TRUE
+"biological_sciences","#16","University of California--Los Angeles","Los Angeles, CA","4.5",TRUE
+"biological_sciences","#16","University of California--San Diego","La Jolla, CA","4.5",TRUE
+"biological_sciences","#16","University of Chicago","Chicago, IL","4.5",TRUE
+"biological_sciences","#16","University of Texas Southwestern Medical Center--Dallas","Dallas, TX","4.5",TRUE
+"biological_sciences","#16","University of Washington","Seattle, WA","4.5",TRUE
+"biological_sciences","#21","Columbia University","New York, NY","4.4",TRUE
+"biological_sciences","#21","Duke University","Durham, NC","4.4",TRUE
+"biological_sciences","#21","Memorial Sloan Kettering Cancer Center, Louis V. Gerstner Jr. Graduate School of Biomedical Sciences","New York, NY","4.4",TRUE
+"biological_sciences","#21","University of California--Davis","Davis, CA","4.4",TRUE
+"biological_sciences","#21","Washington University in St. Louis","St. Louis, MO","4.4",TRUE
+"biological_sciences","#26","University of Colorado--Boulder","Boulder, CO","4.3",TRUE
+"biological_sciences","#26","University of North Carolina--Chapel Hill","Chapel Hill, NC","4.3",TRUE
+"biological_sciences","#26","University of Pennsylvania","Philadelphia, PA","4.3",TRUE
+"biological_sciences","#26","Vanderbilt University","Nashville, TN","4.3",TRUE
+"biological_sciences","#30","Baylor College of Medicine","Houston, TX","4.2",TRUE
+"biological_sciences","#30","Carnegie Mellon University","Pittsburgh, PA","4.2",TRUE
+"biological_sciences","#30","Cornell University, Weill Graduate School of Medical Sciences","New York, NY","4.2",TRUE
+"biological_sciences","#30","University of California--Irvine","Irvine, CA","4.2",TRUE
+"biological_sciences","#30","University of Wisconsin--Madison","Madison, WI","4.2",TRUE
+"biological_sciences","#35","Brown University","Providence, RI","4.1",TRUE
+"biological_sciences","#35","Emory University","Atlanta, GA","4.1",TRUE
+"biological_sciences","#35","Indiana University--Bloomington","Bloomington, IN","4.1",TRUE
+"biological_sciences","#35","Ohio State University","Columbus, OH","4.1",TRUE
+"biological_sciences","#35","University of Georgia","Athens, GA","4.1",TRUE
+"biological_sciences","#35","University of Minnesota--Twin Cities","St. Paul, MN","4.1",TRUE
+"biological_sciences","#41","Georgia Institute of Technology","Atlanta, GA","4.0",TRUE
+"biological_sciences","#41","Mayo Clinic Graduate School of Biomedical Sciences","Rochester, MN","4.0",TRUE
+"biological_sciences","#41","Northwestern University","Evanston, IL","4.0",TRUE
+"biological_sciences","#41","Purdue University--West Lafayette","West Lafayette, IN","4.0",TRUE
+"biological_sciences","#41","University of Arizona","Tucson, AZ","4.0",TRUE
+"biological_sciences","#41","University of California--Santa Barbara","Santa Barbara, CA","4.0",TRUE
+"biological_sciences","#41","University of California--Santa Cruz","Santa Cruz, CA","4.0",TRUE
+"biological_sciences","#41","University of Texas--Austin","Austin, TX","4.0",TRUE
+"biological_sciences","#41","University of Virginia","Charlottesville, VA","4.0",TRUE
+"biological_sciences","#50","Brandeis University","Waltham, MA","3.9",TRUE
+"biological_sciences","#50","Dartmouth College","Hanover, NH","3.9",TRUE
+"biological_sciences","#50","Michigan State University","East Lansing, MI","3.9",TRUE
+"biological_sciences","#50","University of Maryland--College Park","College Park, MD","3.9",TRUE
+"biological_sciences","#50","UT Health/MD Anderson Cancer Center","Houston, TX","3.9",TRUE
+"biological_sciences","#55","Albert Einstein College of Medicine","Bronx, NY","3.8",TRUE
+"biological_sciences","#55","Case Western Reserve University","Cleveland, OH","3.8",TRUE
+"biological_sciences","#55","New York University","New York, NY","3.8",TRUE
+"biological_sciences","#55","Oregon Health and Science University","Beaverton, OR","3.8",TRUE
+"biological_sciences","#55","Pennsylvania State University--University Park","University Park, PA","3.8",TRUE
+"biological_sciences","#55","Rice University","Houston, TX","3.8",TRUE
+"biological_sciences","#55","University of Colorado--Denver","Denver, CO","3.8",TRUE
+"biological_sciences","#55","University of Massachusetts Medical Center--Worcester","Worcester, MA","3.8",TRUE
+"biological_sciences","#55","University of Pittsburgh","Pittsburgh, PA","3.8",TRUE
+"biological_sciences","#55","University of Utah","Salt Lake City, UT","3.8",TRUE
+"biological_sciences","#65","Icahn School of Medicine at Mount Sinai","New York, NY","3.7",TRUE
+"biological_sciences","#65","Rutgers University--New Brunswick","New Brunswick, NJ","3.7",TRUE
+"biological_sciences","#65","University of Connecticut","Storrs, CT","3.7",TRUE
+"biological_sciences","#65","University of Florida","Gainesville, FL","3.7",TRUE
+"biological_sciences","#65","University of Massachusetts--Amherst","Amherst, MA","3.7",TRUE
+"biological_sciences","#65","University of Oregon","Eugene, OR","3.7",TRUE
+"biological_sciences","#65","University of Southern California","Los Angeles, CA","3.7",TRUE
+"biological_sciences","#72","Arizona State University","Tempe, AZ","3.6",TRUE
+"biological_sciences","#72","Boston University","Boston, MA","3.6",TRUE
+"biological_sciences","#72","Colorado State University","Fort Collins, CO","3.6",TRUE
+"biological_sciences","#72","Texas A&M University--College Station","College Station, TX","3.6",TRUE
+"biological_sciences","#72","Tufts University","Medford, MA","3.6",TRUE
+"biological_sciences","#72","Tulane University","New Orleans, LA","3.6",TRUE
+"biological_sciences","#72","University of Alabama at Birmingham","Birmingham, AL","3.6",TRUE
+"biological_sciences","#72","University of California--Riverside","Riverside, CA","3.6",TRUE
+"biological_sciences","#72","University of Iowa","Iowa City, IA","3.6",TRUE
+"biological_sciences","#72","University of Kansas","Lawrence, KS","3.6",TRUE
+"biological_sciences","#72","University of Missouri","Columbia, MO","3.6",TRUE
+"biological_sciences","#72","University of Rochester","Rochester, NY","3.6",TRUE
+"biological_sciences","#72","Virginia Tech","Blacksburg, VA","3.6",TRUE
+"biological_sciences","#85","Iowa State University","Ames, IA","3.5",TRUE
+"biological_sciences","#85","Oregon State University","Corvallis, OR","3.5",TRUE
+"biological_sciences","#85","Stony Brook University--SUNY","Stony Brook, NY","3.5",TRUE
+"biological_sciences","#85","University of Notre Dame","Notre Dame, IN","3.5",TRUE
+"biological_sciences","#85","University of Tennessee--Knoxville","Knoxville, TN","3.5",TRUE
+"biological_sciences","#90","North Carolina State University","Raleigh, NC","3.4",TRUE
+"biological_sciences","#90","University of Illinois--Chicago","Chicago, IL","3.4",TRUE
+"biological_sciences","#92","Auburn University","","3.3",TRUE
+"biological_sciences","#92","Baylor University","Waco, TX","3.3",TRUE
+"biological_sciences","#92","Georgetown University","Washington, DC","3.3",TRUE
+"biological_sciences","#92","Louisiana State University--Baton Rouge","Baton Rouge, LA","3.3",TRUE
+"biological_sciences","#92","Northeastern University","Boston, MA","3.3",TRUE
+"biological_sciences","#92","Rosalind Franklin University of Medicine and Science","North Chicago, IL","3.3",TRUE
+"biological_sciences","#92","University of Kentucky","Lexington, KY","3.3",TRUE
+"biological_sciences","#92","University of Miami","Coral Gables, FL","3.3",TRUE
+"biological_sciences","#92","University of Nebraska--Lincoln","Lincoln, NE","3.3",TRUE
+"biological_sciences","#92","University of New Mexico","Albuquerque, NM","3.3",TRUE
+"biological_sciences","#92","Wake Forest University","Winston-Salem, NC","3.3",TRUE
+"biological_sciences","#92","Washington State University","Pullman, WA","3.3",TRUE
+"biological_sciences","#104","Boston College","Chestnut Hill, MA","3.2",TRUE
+"biological_sciences","#104","Clemson University","Clemson, SC","3.2",TRUE
+"biological_sciences","#104","Rochester Institute of Technology","Rochester, NY","3.2",TRUE
+"biological_sciences","#104","Rutgers University--Newark","Newark, NJ","3.2",TRUE
+"biological_sciences","#104","San Diego State University","","3.2",TRUE
+"biological_sciences","#104","Temple University","Philadelphia, PA","3.2",TRUE
+"biological_sciences","#104","The University of Oklahoma","Norman, OK","3.2",TRUE
+"biological_sciences","#104","Thomas Jefferson University","Philadelphia, PA","3.2",TRUE
+"biological_sciences","#104","University at Buffalo--SUNY","Buffalo, NY","3.2",TRUE
+"biological_sciences","#104","University of Houston","Houston, TX","3.2",TRUE
+"biological_sciences","#104","Wayne State University","Detroit, MI","3.2",TRUE
+"biological_sciences","#115","Binghamton University--SUNY","Binghamton, NY","3.1",TRUE
+"biological_sciences","#115","Brigham Young University","Provo, UT","3.1",TRUE
+"biological_sciences","#115","Florida State University","Tallahassee, FL","3.1",TRUE
+"biological_sciences","#115","George Washington University","Washington, DC","3.1",TRUE
+"biological_sciences","#115","Miami University","Oxford, OH","3.1",TRUE
+"biological_sciences","#115","Montana State University","Bozeman, MT","3.1",TRUE
+"biological_sciences","#115","Rutgers University--Camden","Camden, NJ","3.1",TRUE
+"biological_sciences","#115","University of Alabama","Tuscaloosa, AL","3.1",TRUE
+"biological_sciences","#115","University of Delaware","Newark, DE","3.1",TRUE
+"biological_sciences","#115","University of Hawaii--Manoa","Honolulu, HI","3.1",TRUE
+"biological_sciences","#115","University of Maryland--Baltimore","Baltimore, MD","3.1",TRUE
+"biological_sciences","#115","University of South Carolina","Columbia, SC","3.1",TRUE
+"biological_sciences","#115","William & Mary","Williamsburg, VA","3.1",TRUE
+"biological_sciences","#128","Howard University","Washington, DC","3.0",TRUE
+"biological_sciences","#128","Medical College of Wisconsin","Milwaukee, WI","3.0",TRUE
+"biological_sciences","#128","Utah State University","Logan, UT","3.0",TRUE
+"biological_sciences","#131","Kansas State University","Manhattan, KS","2.9",TRUE
+"biological_sciences","#131","Loyola University Chicago","Chicago, IL","2.9",TRUE
+"biological_sciences","#131","Oklahoma State University","Stillwater, OK","2.9",TRUE
+"biological_sciences","#131","Syracuse University","Syracuse, NY","2.9",TRUE
+"biological_sciences","#131","Texas Tech University","Lubbock, TX","2.9",TRUE
+"biological_sciences","#131","University of California--Merced","Merced, CA","2.9",TRUE
+"biological_sciences","#131","University of Idaho","Moscow, ID","2.9",TRUE
+"biological_sciences","#131","University of Maryland--Baltimore County","Baltimore, MD","2.9",TRUE
+"biological_sciences","#131","University of Montana","Missoula, MT","2.9",TRUE
+"biological_sciences","#131","University of South Florida","Tampa, FL","2.9",TRUE
+"biological_sciences","#131","University of Vermont","Burlington, VT","2.9",TRUE
+"biological_sciences","#142","Drexel University","Philadelphia, PA","2.8",TRUE
+"biological_sciences","#142","Georgia State University","Atlanta, GA","2.8",TRUE
+"biological_sciences","#142","Lehigh University","Bethlehem, PA","2.8",TRUE
+"biological_sciences","#142","University of Arkansas--Fayetteville","Fayetteville, AR","2.8",TRUE
+"biological_sciences","#142","University of New Hampshire","Durham, NH","2.8",TRUE
+"biological_sciences","#142","University of Rhode Island","Kingston, RI","2.8",TRUE
+"biological_sciences","#142","University of Texas--San Antonio","San Antonio, TX","2.8",TRUE
+"biological_sciences","#149","Illinois Institute of Technology","Chicago, IL","2.7",TRUE
+"biological_sciences","#149","University of Louisville","Louisville, KY","2.7",TRUE
+"biological_sciences","#149","University of Wisconsin--Milwaukee","Milwaukee, WI","2.7",TRUE
+"biological_sciences","#152","University of Mississippi","University, MS","2.6",FALSE
+"biological_sciences","#153","Louisiana State University Health Sciences Center--Shreveport","","2.5",TRUE
+"biological_sciences","#153","New Mexico State University","Las Cruces, NM","2.5",TRUE
+"biological_sciences","#153","Northern Arizona University","Flagstaff, AZ","2.5",TRUE
+"biological_sciences","#153","University of Alaska--Fairbanks","Fairbanks, AK","2.5",TRUE
+"biological_sciences","#153","University of Nevada--Reno","Reno, NV","2.5",TRUE
+"biological_sciences","#158","Idaho State University","Pocatello, ID","2.4",TRUE
+"biological_sciences","#158","Illinois State University","Normal, IL","2.4",TRUE

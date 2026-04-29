@@ -1,0 +1,121 @@
+﻿subject,rank,school_name,location,peer_assessment_score,tie_flag
+"political_science","#1","Stanford University","Stanford, CA","4.9",FALSE
+"political_science","#2","Harvard University","Cambridge, MA","4.8",TRUE
+"political_science","#2","Princeton University","Princeton, NJ","4.8",TRUE
+"political_science","#2","University of California--Berkeley","Berkeley, CA","4.8",TRUE
+"political_science","#5","University of Michigan--Ann Arbor","Ann Arbor, MI","4.7",TRUE
+"political_science","#5","Yale University","New Haven, CT","4.7",TRUE
+"political_science","#7","Massachusetts Institute of Technology","Cambridge, MA","4.5",FALSE
+"political_science","#8","Columbia University","New York, NY","4.4",TRUE
+"political_science","#8","University of California--San Diego","La Jolla, CA","4.4",TRUE
+"political_science","#8","University of Chicago","Chicago, IL","4.4",TRUE
+"political_science","#11","Duke University","Durham, NC","4.3",TRUE
+"political_science","#11","University of California--Los Angeles","Los Angeles, CA","4.3",TRUE
+"political_science","#13","New York University","New York, NY","4.2",TRUE
+"political_science","#13","Washington University in St. Louis","St. Louis, MO","4.2",TRUE
+"political_science","#15","Cornell University","Ithaca, NY","4.1",TRUE
+"political_science","#15","University of North Carolina--Chapel Hill","Chapel Hill, NC","4.1",TRUE
+"political_science","#15","University of Wisconsin--Madison","Madison, WI","4.1",TRUE
+"political_science","#18","Emory University","Atlanta, GA","3.9",TRUE
+"political_science","#18","Northwestern University","Evanston, IL","3.9",TRUE
+"political_science","#18","Ohio State University","Columbus, OH","3.9",TRUE
+"political_science","#18","University of Pennsylvania","Philadelphia, PA","3.9",TRUE
+"political_science","#18","University of Rochester","Rochester, NY","3.9",TRUE
+"political_science","#18","University of Texas--Austin","Austin, TX","3.9",TRUE
+"political_science","#18","Vanderbilt University","Nashville, TN","3.9",TRUE
+"political_science","#25","University of California--Davis","Davis, CA","3.7",FALSE
+"political_science","#26","University of Maryland--College Park","College Park, MD","3.6",FALSE
+"political_science","#27","Pennsylvania State University--University Park","University Park, PA","3.5",TRUE
+"political_science","#27","Texas A&M University--College Station","College Station, TX","3.5",TRUE
+"political_science","#27","University of Illinois--Urbana-Champaign","Urbana, IL","3.5",TRUE
+"political_science","#27","University of Minnesota--Twin Cities","Minneapolis, MN","3.5",TRUE
+"political_science","#27","University of Notre Dame","Notre Dame, IN","3.5",TRUE
+"political_science","#27","University of Virginia","Charlottesville, VA","3.5",TRUE
+"political_science","#33","Georgetown University","Washington, DC","3.4",TRUE
+"political_science","#33","Michigan State University","East Lansing, MI","3.4",TRUE
+"political_science","#33","Rice University","Houston, TX","3.4",TRUE
+"political_science","#33","Stony Brook University--SUNY","Stony Brook, NY","3.4",TRUE
+"political_science","#33","University of Washington","Seattle, WA","3.4",TRUE
+"political_science","#38","Brown University","Providence, RI","3.3",TRUE
+"political_science","#38","George Washington University","Washington, DC","3.3",TRUE
+"political_science","#38","University of Georgia","Athens, GA","3.3",TRUE
+"political_science","#41","Indiana University--Bloomington","Bloomington, IN","3.2",TRUE
+"political_science","#41","Johns Hopkins University","Baltimore, MD","3.2",TRUE
+"political_science","#41","University of California--Irvine","Irvine, CA","3.2",TRUE
+"political_science","#41","University of Colorado--Boulder","Boulder, CO","3.2",TRUE
+"political_science","#41","University of Iowa","Iowa City, IA","3.2",TRUE
+"political_science","#41","University of Pittsburgh","Pittsburgh, PA","3.2",TRUE
+"political_science","#47","Rutgers University--New Brunswick","New Brunswick, NJ","3.1",FALSE
+"political_science","#48","Florida State University","Tallahassee, FL","3.0",TRUE
+"political_science","#48","Syracuse University","Syracuse, NY","3.0",TRUE
+"political_science","#48","University of California--Santa Barbara","Santa Barbara, CA","3.0",TRUE
+"political_science","#51","University of Arizona","Tucson, AZ","2.9",FALSE
+"political_science","#52","Arizona State University","Tempe, AZ","2.8",TRUE
+"political_science","#52","Purdue University--West Lafayette","West Lafayette, IN","2.8",TRUE
+"political_science","#52","University of California--Merced","Merced, CA","2.8",TRUE
+"political_science","#52","University of California--Riverside","Riverside, CA","2.8",TRUE
+"political_science","#52","University of Florida","Gainesville, FL","2.8",TRUE
+"political_science","#52","University of Massachusetts--Amherst","Worcester, MA","2.8",TRUE
+"political_science","#58","American University","Washington, DC","2.7",TRUE
+"political_science","#58","Binghamton University--SUNY","Binghamton, NY","2.7",TRUE
+"political_science","#58","Boston University","Boston, MA","2.7",TRUE
+"political_science","#58","University of Houston","Houston, TX","2.7",TRUE
+"political_science","#62","Boston College","Chestnut Hill, MA","2.6",TRUE
+"political_science","#62","Claremont Graduate University","Claremont, CA","2.6",TRUE
+"political_science","#62","CUNY Graduate School and University Center","New York, NY","2.6",TRUE
+"political_science","#62","Georgia State University","Atlanta, GA","2.6",TRUE
+"political_science","#62","Northeastern University","Boston, MA","2.6",TRUE
+"political_science","#62","University of Nebraska--Lincoln","Lincoln, NE","2.6",TRUE
+"political_science","#62","University of South Carolina","Columbia, SC","2.6",TRUE
+"political_science","#69","Temple University","Philadelphia, PA","2.5",TRUE
+"political_science","#69","University of Connecticut","Storrs, CT","2.5",TRUE
+"political_science","#69","University of Kansas","Lawrence, KS","2.5",TRUE
+"political_science","#69","University of Missouri","Columbia, MO","2.5",TRUE
+"political_science","#69","University of North Texas","Denton, TX","2.5",TRUE
+"political_science","#74","Brandeis University","Waltham, MA","2.4",TRUE
+"political_science","#74","Howard University","Washington, DC","2.4",TRUE
+"political_science","#74","University at Buffalo--SUNY","Buffalo, NY","2.4",TRUE
+"political_science","#74","University of California--Santa Cruz","Santa Cruz, CA","2.4",TRUE
+"political_science","#74","University of Kentucky","Lexington, KY","2.4",TRUE
+"political_science","#74","University of New Mexico","Albuquerque, NM","2.4",TRUE
+"political_science","#74","University of Oregon","Eugene, OR","2.4",TRUE
+"political_science","#81","George Mason University","Fairfax, VA","2.3",TRUE
+"political_science","#81","The University of Oklahoma","Norman, OK","2.3",TRUE
+"political_science","#81","University at Albany--SUNY","Albany, NY","2.3",TRUE
+"political_science","#81","University of Mississippi","University, MS","2.3",TRUE
+"political_science","#81","University of Tennessee--Knoxville","Knoxville, TN","2.3",TRUE
+"political_science","#81","University of Wisconsin--Milwaukee","Milwaukee, WI","2.3",TRUE
+"political_science","#87","New School","New York, NY","2.2",TRUE
+"political_science","#87","Texas Tech University","Lubbock, TX","2.2",TRUE
+"political_science","#87","University of Delaware","Newark, DE","2.2",TRUE
+"political_science","#87","University of Illinois--Chicago","Chicago, IL","2.2",TRUE
+"political_science","#87","University of Utah","Salt Lake City, UT","2.2",TRUE
+"political_science","#92","Colorado State University","Fort Collins, CO","2.1",TRUE
+"political_science","#92","Louisiana State University--Baton Rouge","Baton Rouge, LA","2.1",TRUE
+"political_science","#92","University of Texas--Dallas","Richardson, TX","2.1",TRUE
+"political_science","#92","Washington State University","Pullman, WA","2.1",TRUE
+"political_science","#96","Baylor University","Waco, TX","2.0",TRUE
+"political_science","#96","University of Cincinnati","Cincinnati, OH","2.0",TRUE
+"political_science","#96","University of Nevada--Las Vegas","Las Vegas, NV","2.0",TRUE
+"political_science","#99","Loyola University Chicago","Chicago, IL","1.9",TRUE
+"political_science","#99","Southern Illinois University--Carbondale","Carbondale, IL","1.9",TRUE
+"political_science","#99","University of Alabama","Tuscaloosa, AL","1.9",TRUE
+"political_science","#99","University of Missouri--St. Louis","St. Louis, MO","1.9",TRUE
+"political_science","#99","Wayne State University","Detroit, MI","1.9",TRUE
+"political_science","#104","Florida International University","Miami, FL","1.8",TRUE
+"political_science","#104","Teachers College, Columbia University","New York, NY","1.8",TRUE
+"political_science","#104","West Virginia University","Morgantown, WV","1.8",TRUE
+"political_science","#107","Kent State University","Kent, OH","1.7",TRUE
+"political_science","#107","Northern Illinois University","DeKalb, IL","1.7",TRUE
+"political_science","#107","The Catholic University of America","Washington, DC","1.7",TRUE
+"political_science","#107","University of Hawaii--Manoa","Honolulu, HI","1.7",TRUE
+"political_science","#107","University of Nevada--Reno","Reno, NV","1.7",TRUE
+"political_science","#112","Idaho State University","Pocatello, ID","1.6",TRUE
+"political_science","#112","Mississippi State University","","1.6",TRUE
+"political_science","#112","Northern Arizona University","Flagstaff, AZ","1.6",TRUE
+"political_science","#112","University of Dallas","Irving, TX","1.6",TRUE
+"political_science","#112","University of New Orleans","New Orleans, LA","1.6",TRUE
+"political_science","#112","University of South Dakota","Vermillion, SD","1.6",TRUE
+"political_science","#112","Western Michigan University","Kalamazoo, MI","1.6",TRUE
+"political_science","#119","Clark Atlanta University","Atlanta, GA","1.5",FALSE
+"political_science","#120","Hillsdale College","Hillsdale, MI","1.4",FALSE
